@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="sh.css">
+</head>
+<body>
+  <table>
+    <thead>
+      <tr>
+        <th>Item</th>
+        <th>Price</th>
+        <th>Qty</th>
+        <th>Subtotal</th>
+      </tr>
+    </thead>
+    <tbody id="cartBody">
+      <tr data-price="25">
+        <td>Mouse</td>
+        <td>$25</td>
+        <td>
+          <button onclick="adjustQty(this, -1)">-</button>
+          <span class="qty">1</span>
+          <button onclick="adjustQty(this, 1)">+</button>
+        </td>
+        <td class="subtotal">$25.00</td>
+      </tr>
+      <tr data-price="80">
+        <td>Keyboard</td>
+        <td>$80</td>
+        <td>
+          <button onclick="adjustQty(this, -1)">-</button>
+          <span class="qty">1</span>
+          <button onclick="adjustQty(this, 1)">+</button>
+        </td>
+        <td class="subtotal">$80.00</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="total">Total: $0.00</h2>
+  <span id="cartBadge" style="display:none">(10% Discount Applied)</span>
+
+  <script src="shop.js"></script>
+</body>
+</html>
